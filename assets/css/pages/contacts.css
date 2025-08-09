@@ -1,0 +1,81 @@
+.contacts-hero {
+    background: linear-gradient(135deg, #4a6cf7, #00c2a8);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+.contacts-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+.contact-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.contact-card h3 {
+    margin-bottom: 10px;
+}
+.contact-card a {
+    color: #4a6cf7;
+    text-decoration: none;
+}
+.contact-form-section {
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.contact-form-section label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 500;
+}
+.contact-form-section input,
+.contact-form-section textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+.contact-form-section button {
+    margin-top: 20px;
+    width: 100%;
+}
+.server-status {
+    margin-top: 40px;
+}
+.server-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.server-card {
+    flex: 1 1 200px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.status-indicator {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin: 10px auto;
+}
+.status-indicator.online {
+    background: #28a745;
+}
+.status-indicator.offline {
+    background: #dc3545;
+}
+.status-text {
+    font-weight: bold;
+}
